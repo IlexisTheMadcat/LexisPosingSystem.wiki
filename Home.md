@@ -1,2 +1,48 @@
 Welcome to the LexisPosingSystem wiki! \
 Learn about setting up LPS and how to use the many various controls for this unique, and understandably, complicated posing system.
+
+Lexi's Posing System, also known as LPS, is a tool for VRChat avatars that allows users to carry and pose up to 3 clones of their avatar or other avatars they've created. \
+Unlike other takes on posing systems, this system uses _too many to count_ parameters to control a shared armature for the puppets. The parameters store information about the puppet transform data to allow persistence and various quality-of-life features.
+
+This posing system can be purchased here: https://ilexisthemadcat.booth.pm/items/6215800 \
+Demo video: [[VRChat] Lexi's Posing System Demo (March 2025)](https://youtu.be/avXMTtn-ZQQ)
+
+Contents: (Protip: [|^|](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#lexisposingsystem-documentation) takes you back here!)
+- [Quick Start](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#quick-start)
+  - [1) Drag prefab into scene](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#1-drag-prefab-into-scene)
+  - [2) Duplicate avatar](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#2-duplicate-avatar)
+  - [3) Remove excess objects](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#3-remove-excess-objects)
+  - [4) Drag duplicate into LPS](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#4-drag-duplicate-into-lps)
+  - [5) Match bone names](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#5-match-bone-names)
+  - [6) Calibration](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#6-calibration)
+  - [7) Reset calibrators](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#7-reset-calibrators)
+  - [8) Attach MA Merge Armature](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#8-attach-ma-merge-armature)
+  - [9) Link puppet to LPS](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#9-link-puppet-to-lps)
+  - [10) Link LPS to avatar](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#10-link-lps-to-avatar)
+  - [11) Position aim joint pointer](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#11-position-aim-joint-pointer)
+  - [12) Clean up](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#12-clean-up)
+- [Usage](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#usage)
+  - [Menus](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#menus)
+    - [Lexi's Posing System](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#lexis-posing-system)
+    - [Settings](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#settings)
+    - [Saving](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#saving)
+      - [Folders](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#folders)
+      - [Save slots](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#save-slots)
+    - [Manipulation](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#manipulation)
+    - [Rotation](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#rotation)
+    - [Hands](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#hands)
+    - [Eyes](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#eyes)
+  - [Gadgets](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#gadgets)
+    - [Rotation Gadgets](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#rotation-gadgets)
+    - [Aim Joint Gadgets](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#aim-joint-gadgets)
+    - [Physbone Gadgets](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#physbone-gadgets)
+    - [Move Gadget](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#move-gadget)
+- [Advanced Setup](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#advanced-setup)
+  - [Puppets with Modular Avatar](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#puppets-with-modular-avatar) (Important)
+  - [Puppets with unsupported VRCFury](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#puppets-with-vrcfury) (Important)
+  - [Manual Calibration](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#manual-calibration)
+  - [Gadget Scaling](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#gadget-scaling) (Important if the puppet is big or small)
+  - [FX Layer Cloning](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#fx-layer-cloning)
+    - [MMD Facials Note](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#mmd-facials-note)
+- [Statistics](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#statistics)
+- [OSC Program](https://github.com/IlexisTheMadcat/LexisPosingSystem/blob/main/README.md#osc-program)
